@@ -1,0 +1,49 @@
+# .gitignore Template for MERN Application
+
+# Dependencies
+node_modules/
+client/node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables - NEVER commit these!
+.env
+.env.local
+.env.*.local
+config/.env
+
+# Build directories
+client/build/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Miscellaneous
+.cache/
+.temp/
+tmp/
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
